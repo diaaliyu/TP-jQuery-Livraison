@@ -1,3 +1,7 @@
+Le titre du projet : TP-jQuery-Livraison
+Membre : Seyuduna Aliyu DIA
+Description du projet :
+
 TP jQuery : Gestion des animations avec la méthode stop()
 Travaux pratiques Développement Web
 
@@ -13,3 +17,6 @@ Un titre : « Simulation de livraison ».
 Un élément représentant le camion (une image ou un bloc HTML).
 Une zone de déplacement horizontale.
 Six boutons : Démarrer, Stop 1, Stop 2, Stop 3, Stop 4 et Réinitialiser.
+
+Les technologies utilisées : HTML, CSS et jQuery
+Les instructions pour exécuter le projet : le navigateur
